@@ -1,0 +1,184 @@
+body {
+font-family: Nunito Sans;
+font-weight: 400;
+font-size: 14px;
+line-height: 191%;
+color: rgba(255, 255, 255, 1);
+margin: 0 auto;
+display: flex;
+justify-content: center;
+background-color: rgba(19, 19, 19, 1);
+}
+.slayder {
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  margin: 107px auto;
+  height: 650px;
+  overflow: hidden;
+}
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.slide.active {
+  display: block;
+  opacity: 1;
+}
+.slayder-links {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  z-index: 10;
+}
+.slayder-links__items {
+  list-style: none;
+  padding: 0;
+  padding-right: 194px;
+  margin: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 40px;
+}
+.slayder-links__items a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.6);
+  font-family: 'Yeseva One', serif;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+.slayder-links__items a.active,
+.slayder-links__items a:hover {
+  color: rgba(227, 184, 115, 1);
+}
+.slayder-box {
+display: flex;
+padding: 124px 134px 124px 134px;
+gap: 50px;
+}
+.slayder-box-text {
+width: 442px;
+}
+.slayder-box-text_title h1 {
+font-family: Yeseva One;
+font-size: 27px;
+line-height: 139%;
+letter-spacing: -7%;
+text-transform: uppercase;
+color: rgba(227, 184, 115, 1);
+width: 253px;
+margin: 0;
+}
+.slayder-box-text_title p {
+width: 442px;
+margin: 0;
+padding-top: 34px;
+}
+.slayder_item1 {
+display: flex;
+flex-direction: column;
+gap: 34px;
+}
+.text-about_items {
+height: 79px;
+}
+.text-about_items h3 {
+font-family: Yeseva One;
+font-size: 18px;
+line-height: 139%;
+text-transform: uppercase;
+color: rgba(227, 184, 115, 1);
+margin: 0;
+}
+.slayder-box-text_about {
+display: flex;
+flex-wrap: wrap;
+flex-direction: row;
+gap: 34px;
+width: 442px;
+padding-top: 42px;
+}
+.slayder-arrow {
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  z-index: 10;
+}
+.slayder_arrow {
+display: flex;
+align-items: center;
+margin-top: 31px;
+}
+.slayder-arrow__left {
+    margin-right: 30px;
+}
+.slayder-arrow__right {
+    margin-left: 30px;
+}
+.slayder-arrow__left,
+.slayder-arrow__right {
+  cursor: pointer;
+  font-size: 36px;
+  color: rgba(255, 255, 255, 0.8);
+  user-select: none;
+}
+.slayder-arrow__left:hover,
+.slayder-arrow__right:hover {
+  color: rgba(255, 255, 255, 1);
+}
+.slayder-dots-container {
+  display: flex;
+  gap: 12px;
+}
+.slayder-dot {
+  width: 12px;
+  height: 12px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.slayder-dot.active {
+  background-color: rgba(255, 255, 255, 1);
+  transform: scale(1.2);
+}
+.slayder_dots {
+width: 10px;
+height: 10px;
+background: rgba(255, 255, 255, 0.3);
+border-radius: 50%;
+margin: 0 9px;
+cursor: pointer;
+transition: background 0.4s ease;
+}
+.slayder_dots:active {
+width: 10px;
+height: 10px;
+background: rgba(255, 255, 255, 1);
+border-radius: 50%;
+margin: 0 9px;
+cursor: pointer;
+transition: background 0.4s ease;
+}
+.slayder-box__images {
+width: 679px;
+height: 483px;
+overflow: hidden;
+}
+.slayder-box__images img {
+width: auto;
+height: auto;
+object-fit: cover;
+}
