@@ -4,9 +4,7 @@
 
 ## Посмотреть сайт
 
-[Открыть слайдер на GitHub Pages](https://Dimon-1256.github.io/slayder/)
-
-> Ссылка станет доступна после включения GitHub Pages в настройках репозитория.
+[Открыть слайдер на GitHub Pages](https://dimon-1256.github.io/Slayder/)
 
 ## Возможности
 
